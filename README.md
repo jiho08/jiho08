@@ -15,9 +15,6 @@
 
 <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white"/>
 
-# 연락처
-<img src="https://img.shields.io/badge/jih0_08-5865F2?style=for-the-badge&logo=Discord&logoColor=white"/></a>
-
 # 백준
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jiho08)](https://solved.ac/ko/u/jiho08/)<br>
 
