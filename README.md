@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/jiho0995-5865F2?style=for-the-badge&logo=Discord&logoColor=white"/></a>
 
 # 백준
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=cogito08)](https://solved.ac/cogito08/)<br>
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jiho08)](https://solved.ac/ko/u/jiho08/)<br>
 
 # 깃허브
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=jiho08&theme=dark&locale=ko" alt="GitHub Streak" /></a>
